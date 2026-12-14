@@ -1,0 +1,18 @@
+{
+  "id": {{ cookiecutter.plugin_slug | tojson }},
+  "name": {{ cookiecutter.plugin_name | tojson }},
+  "version": "v1.0.0",
+  "description": "Floating panel with isolated styles",
+  "type": "File",
+  "path": "data/plugins/{{ cookiecutter.plugin_slug }}.js",
+  "url": "",
+  "triggers": ["on::manual", "on::ready"],
+  "menus": {"Show panel": "showPanel", "Hide panel": "hidePanel"},
+  "hasUI": true,
+  "tags": [],
+  "group": "",
+  "status": 0,
+  "disabled": false,
+  "context": {"profiles": {}, "subscriptions": {}, "rulesets": {}, "plugins": {}, "scheduledtasks": {}},
+  "configuration": []
+}

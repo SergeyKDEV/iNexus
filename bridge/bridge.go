@@ -28,7 +28,7 @@ var Env = &EnvResult{
 	IsStartup:    true,
 	PreventExit:  true,
 	WebviewPath:  "",
-	AppId:        "GUI.for.Clash",
+	AppId:        "iNexus",
 	AppName:      "",
 	AppVersion:   "v1.29.0",
 	BasePath:     "",

@@ -147,7 +147,7 @@ export const DefaultPluginHubSources = () => [
     name: APP_TITLE,
     url: `https://api.github.com/repos/GUI-for-Cores/Plugin-Hub/contents/plugins/${
       {
-        'GUI.for.Clash': 'gfc',
+        'iNexus': 'gfc',
         'GUI.for.SingBox': 'gfs',
       }[APP_TITLE]
     }.json?ref=main`,

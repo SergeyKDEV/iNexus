@@ -1,3 +1,9 @@
+# iNexus
+
+A fork of [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) for Mihomo. iNexus uses its own application data directory on macOS and reads release metadata from this fork. The preview and user guide below cover upstream.
+
+[Create a UI plugin with Cookiecutter](templates/plugin/)
+
 ## Preview
 
 Take a look at the live version here: 👉 <a href="https://gui-for-cores.github.io/guide/gfc/" target="_blank">Live Demo</a>
@@ -20,18 +26,18 @@ Take a look at the live version here: 👉 <a href="https://gui-for-cores.github
 
 - Go [link](https://go.dev/)
 
-- Wails [link](https://wails.io/) ：`go install github.com/wailsapp/wails/v2/cmd/wails@latest`
+- Wails [link](https://wails.io/) ：`go install github.com/wailsapp/wails/v2/cmd/wails@v2.17.0`
 
 2、Pull and Build
 
 ```bash
-git clone https://github.com/GUI-for-Cores/GUI.for.Clash.git
+git clone https://github.com/SergeyKDEV/iNexus.git
 
-cd GUI.for.Clash/frontend
+cd iNexus/frontend
 
 pnpm install --frozen-lockfile && pnpm build
 
 cd ..
 
-wails build
+wails build -m -s -trimpath -skipbindings
 ```
